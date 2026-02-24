@@ -1,0 +1,31 @@
+# FinQueryRAG - RAG-based Financial Research Assistant
+# Python 3.11+
+
+# Core
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+langchain-text-splitters>=0.0.1
+
+# Vector store
+faiss-cpu>=1.7.4
+
+# Embeddings & LLM
+openai>=1.12.0
+
+# Document loading
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+reportlab>=4.0.0
+
+# Data
+pandas>=2.0.0
+
+# Frontend
+streamlit>=1.29.0
+
+# Config & env
+python-dotenv>=1.0.0
+
+# Optional: typing extensions for older Python
+typing-extensions>=4.9.0
